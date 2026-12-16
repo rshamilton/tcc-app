@@ -1,6 +1,6 @@
 # Tree Cost Calculator
 
-> Tree Cost Calculator is a free iPhone and iPad app for tree service professionals that turns a tree's circumference and height into a priced tree removal estimate, then sends it to the customer as a PDF estimate or invoice. No ads, no account, open source (GNU GPL v3). Requires iOS 17 or later. Works offline.
+> Tree Cost Calculator is a free iPhone and iPad app for tree service professionals that turns a tree's circumference and height into a priced tree removal estimate, then sends it to the customer as a PDF estimate or invoice. No ads, no account. Requires iOS 17 or later. Works offline.
 
 Key facts:
 - Price per tree = starting fee + volume x rate, where volume = circumference x circumference x height / 12.56 (cubic feet, or cubic meters if you measure in meters). Example: 6 ft circumference, 50 ft height = 143.3 cu ft; at $10 per cu ft plus a $150 starting fee = $1,583.12 (example rates only; the user sets their own).
@@ -12,7 +12,7 @@ Key facts:
 
 ## App
 - [Download on the App Store](https://apps.apple.com/app/id6760602763): iPhone and iPad, iOS 17 or later
-- [Source code on GitHub](https://github.com/rshamilton/tcc-app): GNU GPL v3; report bugs and suggest features at https://github.com/rshamilton/tcc-app/issues
+- [Report a bug or suggest a feature](https://github.com/rshamilton/tcc-app/issues)
 - [Home page and FAQ](https://rshamilton.github.io/tcc-app/): features, how the price is worked out, who it is for
 
 ## Free calculators (run in the browser, no sign-up)
@@ -24,4 +24,4 @@ Key facts:
 ## Help and policies
 - [Support](https://rshamilton.github.io/tcc-app/support.html): getting started, FAQ, troubleshooting, contact treecostcalculator@googlegroups.com
 - [Privacy Policy](https://rshamilton.github.io/tcc-app/privacy.html): Data Not Collected
-- [Terms of Use](https://rshamilton.github.io/tcc-app/terms.html): GPL v3 source license, Apple EULA for the App Store copy, estimates-only disclaimers
+- [Terms of Use](https://rshamilton.github.io/tcc-app/terms.html): Apple EULA for the App Store copy, estimates-only disclaimers
