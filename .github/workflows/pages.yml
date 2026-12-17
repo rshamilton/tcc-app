@@ -1,4 +1,5 @@
 # Publishes the website/ folder to GitHub Pages (https://rshamilton.github.io/tcc-app/).
+# Runs only in the public rshamilton/tcc-app repo; the private tcc repo keeps this file as the source copy.
 name: Website
 
 on:
@@ -18,6 +19,7 @@ concurrency:
 
 jobs:
   deploy:
+    if: github.repository == 'rshamilton/tcc-app'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

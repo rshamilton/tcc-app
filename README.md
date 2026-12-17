@@ -6,3 +6,12 @@ https://rshamilton.github.io/tcc-app/, including the app's [privacy policy](http
 [terms of use](https://rshamilton.github.io/tcc-app/terms) and [support page](https://rshamilton.github.io/tcc-app/support).
 
 Report a bug or suggest a feature in [Issues](https://github.com/rshamilton/tcc-app/issues).
+
+## How this repository is updated
+
+This repository only hosts the site. Its files are a copy of the `website/` folder in the private `rshamilton/tcc`
+repository, where all edits are made. After a change there, the folder is copied here and pushed to `main`, and the
+`Website` workflow deploys it to GitHub Pages. Please don't edit the files here directly; they are replaced on the next
+copy.
+
+The app's privacy policy, terms and support links point to this site, so this repository stays public.
